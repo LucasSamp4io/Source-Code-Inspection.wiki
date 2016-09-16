@@ -63,7 +63,8 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ||3. O sistema informa o saldo atual. Caso de Uso é encerrado.
 
 **Fluxo de Exceção - O Saldo é insuficiente para emissão do bilhete**
-|Ação do Ator    |Ação do Sistema
+
+|Ação do Ator |Ação do Sistema
 |--- |---
 ||1. O Sistema informa que o saldo é insuficiente.
 ||2. Volta ao passo 3 do Fluxo Principal.
