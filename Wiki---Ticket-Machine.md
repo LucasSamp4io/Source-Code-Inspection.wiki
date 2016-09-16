@@ -40,3 +40,16 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ||	2. Enquanto o Cliente não retirar a nota de papel-moeda, o Sistema informa que a nota de papel-moeda é inválida.
 |3. O Cliente retira a nota de papel-moeda.	|
 ||	4. Volta ao passo 6 do Fluxo Principal.
+
+#### **CSU02 - Solicitar Bilhete**
+|Identificador |CSU02
+|--- |---
+|**Nome**| Solicitar Bilhete
+|**Atores**| Cliente
+|**Sumário**| Um único bilhete de transporte é impresso
+|**Complexidade**| Fácil
+|**Regras de Negócio**|N/D
+|**Pré-Condições**|N/D
+|**Pós-Condições**| Um bilhete é emitido e o seu valor é debitado do saldo disponível
+|**Ponto de Inclusão**| N/D
+|**Ponte de Extensão**| N/D
