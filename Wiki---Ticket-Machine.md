@@ -53,3 +53,18 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 |**Pós-Condições**| Um bilhete é emitido e o seu valor é debitado do saldo disponível
 |**Ponto de Inclusão**| N/D
 |**Ponte de Extensão**| N/D
+
+**Fluxo Principal**
+
+|Ação do Ator   |Ação do Sistema
+|--- |---
+|1: O Cliente Solicita Impressão do Bilhete de Transporte | 
+||2. O Sistema verifica o saldo e emite o bilhete.
+||3. O sistema informa o saldo atual. Caso de Uso é encerrado.
+
+**Fluxo de Exceção - O Saldo é insuficiente para emissão do bilhete**
+|Ação do Ator |Ação do Sistema
+|--- |---
+||1. O Sistema informa que o saldo é insuficiente.
+||2. Volta ao passo 3 do Fluxo Principal.
+
